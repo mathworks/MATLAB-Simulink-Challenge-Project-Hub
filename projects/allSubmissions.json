@@ -2144,5 +2144,28 @@
         "submission_date": "2026-07-13",
         "video_url": "https://youtu.be/GNs2XaKe7Ug",
         "TS": false
+    },
+    {
+        "project_title": "Deep Image Prior for Inverse Problems in Imaging",
+        "project_id": 244,
+        "tech_trend": [
+            "Artificial Intelligence",
+            "Computer Vision"
+        ],
+        "submission_title": "Training-Free Image Denoising, Inpainting (with Decaying Interpolation Prior) and 4× Super-Resolution using Deep Image Prior in MATLAB",
+        "summary": "Implements the Deep Image Prior in MATLAB with custom training loops and U-Net/ResNet-encoder generators to solve denoising, two inpainting variants, and 4× super-resolution, including pretrained weights and PSNR/SSIM comparison against classical filters.",
+        "tags": [
+            "Deep Learning",
+            "Image Processing",
+            "Inverse Problems",
+            "Deep Image Prior",
+            "Image Inpainting"
+        ],
+        "authors": "Nick Afanyu Ngwa",
+        "affiliation": "GITAM Deemed To Be University",
+        "repo_url": "https://github.com/wonka360/Deep-Image-Prior-MATLAB-Capstone-Project",
+        "submission_date": "2026-12-07",
+        "video_url": "",
+        "TS": false
     }
 ]
